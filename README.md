@@ -1,18 +1,20 @@
-# Drishya Production (Website Template)
+# Drishya Production
 
-A bilingual (English / Arabic) website template for a film and advertising studio.
+A bilingual (English / Arabic) website for a film and advertising studio, with a custom backend.
 
 ## Features
 - English / Arabic switch with right-to-left layout
 - Scroll animations and smooth scrolling
-- Project cost estimator (sample prices)
+- Project cost estimator
 - Services, work gallery, process timeline and FAQ
-- Contact form UI and cookie preferences
 - Responsive design
 
 ## Tech
-HTML, CSS, JavaScript, GSAP, ScrollTrigger, Lenis
+Frontend: HTML, CSS, JavaScript, GSAP, Lenis
+Backend: private
+
+## Demo
+[Watch the video walkthrough] - https://drishyaproduction.com
 
 ## Note
-This is a template. Names, numbers, testimonials, prices and contact details shown in it are placeholders.
-The contact form is not connected to a backend. Source code is private.
+Client project. Source code and backend are private.
