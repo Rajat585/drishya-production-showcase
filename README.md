@@ -10,11 +10,12 @@ A bilingual (English / Arabic) website for a film and advertising studio, with a
 - Responsive design
 
 ## Tech
-Frontend: HTML, CSS, JavaScript, GSAP, Lenis
+Frontend: HTML, CSS, JavaScript, GSAP, Lenis  
 Backend: private
 
 ## Demo
-[Watch the video walkthrough] - https://drishyaproduction.com
+-  [Live Website](https://drishyaproduction.com)
+-  [Video Walkthrough](https://youtu.be/Oh-avNHPvR4)
 
 ## Note
 Client project. Source code and backend are private.
